@@ -2,7 +2,7 @@
 title: "ことばのあや：「お元気ですか？」を毎日会う人に使わない理由｜英語のHow are you?に代わる自然な挨拶"
 description: "日本語の「お元気ですか？」を英語の \"How are you?\" 感覚で毎日会う人に使うと、相手が少し戸惑うことがあります。なぜ毎日は使わないのかの理由と、「おはようございます」「最近どう？」「お久しぶりです」の使い分けやクイズ5問を解説します。"
 slug: "kotoba-no-aya-ogenki-desuka-vs-natural-japanese-greetings"
-date: "2027-01-12T08:00:00+09:00"
+date: "2027-01-13T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-kotoba-ogenki-desuka.webp"
 categories:
   - "ことばのあや"

@@ -2,7 +2,7 @@
 title: "くらべてみました：「〜ほうがいい」VS「〜べきだ」VS「〜なければならない」の違い｜助言と義務の境界線"
 description: "日本語の「〜ほうがいい」「〜べきだ」「〜なければならない」は、どれも英語では \"should\" や \"must\" に訳され、使い分けに迷う表現です。優しさや強さの度合い、目上の方に使う際の注意点と言い換え表現、否定形やクイズ5問までわかりやすく解説します。"
 slug: "japanese-comparing-houga-ii-vs-bekida-vs-nakereba-naranai"
-date: "2027-01-11T08:00:00+09:00"
+date: "2027-01-12T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-comparing-houga-ii-bekida-nakereba.webp"
 categories:
   - "くらべてみました"

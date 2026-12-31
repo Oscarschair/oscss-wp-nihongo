@@ -2,7 +2,7 @@
 title: "街角サバイバル：日本の「免税ショッピング（Tax-Free）」攻略ガイド｜パスポートとリファンド手続き"
 description: "日本の買い物で消費税が戻ってくる「免税（Tax-Free）」手続き。税抜5,000円以上の条件や、2026年11月から導入されたリファンド方式の仕組み、レジで使える神フレーズや空港税関での確認ポイントまでクイズ5問付きで解説します。"
 slug: "street-japanese-tax-free-shopping-passport-refund-guide"
-date: "2027-01-09T08:00:00+09:00"
+date: "2027-01-10T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-street-tax-free-rpg.webp"
 categories:
   - "街角サバイバル"

@@ -2,7 +2,7 @@
 title: "くらべてみました：「開く」VS「開ける」自動詞と他動詞の違い｜ドアが『開けました』を防ぐ法則"
 description: "「ドアが開きました」と「ドアを開けました」の違いに迷っていませんか？日本語の自動詞（〜が）と他動詞（〜を）は、英語では同じ \"open\" に訳され混同しやすい表現です。自然現象と人の動作の違いや語尾の法則、クイズ5問をわかりやすく解説します。"
 slug: "japanese-comparing-intransitive-vs-transitive-verbs-aku-akeru"
-date: "2027-01-07T08:00:00+09:00"
+date: "2027-01-08T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-comparing-aku-vs-akeru.webp"
 categories:
   - "くらべてみました"

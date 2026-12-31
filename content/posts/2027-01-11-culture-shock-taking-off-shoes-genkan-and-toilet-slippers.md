@@ -2,7 +2,7 @@
 title: "カルチャーショック：なぜ日本は「玄関で靴を脱ぎ」トイレでスリッパを履き替えるの？｜『ウチとソト』の境界線"
 description: "日本の家や旅館、居酒屋の玄関で靴を脱ぎ、さらにトイレでは専用スリッパに履き替える理由を知っていますか？神道や「ウチとソト」の意識、畳を守る暮らしの知恵から、うっかりやりがちなスリッパ履き忘れ防止のコツやクイズ5問までわかりやすく解説します。"
 slug: "culture-shock-taking-off-shoes-genkan-and-toilet-slippers"
-date: "2027-01-10T08:00:00+09:00"
+date: "2027-01-11T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-culture-genkan-toilet-slippers.webp"
 categories:
   - "カルチャーショック"

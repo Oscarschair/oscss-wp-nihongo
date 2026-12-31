@@ -2,7 +2,7 @@
 title: "街角サバイバル：日本の「温泉旅館」宿泊攻略ガイド｜浴衣の合わせ方・スリッパと入湯税の謎"
 description: "日本の温泉旅館に泊まるとき、玄関のスリッパ、畳の客室、浴衣の合わせ方、そしてチェックアウト時の「入湯税」に戸惑っていませんか？左前NGの理由からトイレ専用スリッパ、夕食中に布団が敷かれる仕組み、フロントで使える神フレーズまでクイズ5問付きで解説します！"
 slug: "street-japanese-ryokan-inn-stay-yukata-slippers-guide"
-date: "2027-01-01T08:00:00+09:00"
+date: "2027-01-02T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-street-ryokan-stay-rpg.webp"
 categories:
   - "街角サバイバル"

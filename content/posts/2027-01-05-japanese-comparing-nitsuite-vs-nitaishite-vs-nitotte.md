@@ -2,7 +2,7 @@
 title: "くらべてみました：「〜について」VS「〜に対して」VS「〜にとって」の違い｜テーマ・相手・立場の使い分け"
 description: "「日本について」「日本に対して」「日本にとって」はどれも英語で \"about / for / to\" に訳されがちですが、文の意味は全く別物です！テーマ（スポットライト）・相手（矢印）・視点（メガネ）のイメージで3つの決定的な違いを比較表とクイズ5問でわかりやすく整理します。"
 slug: "japanese-comparing-nitsuite-vs-nitaishite-vs-nitotte"
-date: "2027-01-04T08:00:00+09:00"
+date: "2027-01-05T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-comparing-nitsuite-nitaishite-nitotte.webp"
 categories:
   - "くらべてみました"
@@ -14,7 +14,7 @@ tags:
   - JLPT N2
   - 日本語表現
 ---
-<ruby>前回<rt>ぜんかい</rt></ruby>の「くらべてみました」では、「[『〜てみる』VS『〜ようとする』の<ruby>違<rt>ちが</rt></ruby>い｜<ruby>英語<rt>えいご</rt></ruby>のtryをそのまま<ruby>訳<rt>やく</rt></ruby>す<ruby>大誤解<rt>だいごかい</rt></ruby>](/japanese-comparing-temiru-vs-youtosuru-try-differences/)」をお<ruby>届<rt>とど</rt></ruby>けしました。
+<ruby>前回<rt>ぜんかい</rt></ruby>の「くらべてみました」では、「[『<ruby>元旦<rt>がんたん</rt></ruby>』VS『<ruby>元日<rt>がんじつ</rt></ruby>』の<ruby>違<rt>ちが</rt></ruby>い｜『よいお<ruby>年<rt>とし</rt></ruby>を』と『あけましておめでとう』の<ruby>使<rt>つか</rt></ruby>い<ruby>分<rt>わ</rt></ruby>け](/japanese-comparing-gantan-vs-ganjitsu-new-year-greetings/)」をお<ruby>届<rt>とど</rt></ruby>けしました。
 
 <ruby>日本語<rt>にほんご</rt></ruby>の<ruby>中級<rt>ちゅうきゅう</rt></ruby>（JLPT N3〜N2）に<ruby>入<rt>はい</rt></ruby>ると、<ruby>形<rt>かたち</rt></ruby>がそっくりで<ruby>混同<rt>こんどう</rt></ruby>しやすい<strong>「に＋<ruby>動詞<rt>どうし</rt></ruby>・<ruby>表現<rt>ひょうげん</rt></ruby>」の3<ruby>兄弟<rt>きょうだい</rt></ruby></strong>が<ruby>登場<rt>とうじょう</rt></ruby>します。それが、<strong>「〜について」「〜に<ruby>対<rt>たい</rt></ruby>して」「〜にとって」</strong>です！
 

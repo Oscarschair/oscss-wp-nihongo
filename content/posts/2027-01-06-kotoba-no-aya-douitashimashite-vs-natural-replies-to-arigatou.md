@@ -2,7 +2,7 @@
 title: "ことばのあや：「どういたしまして」は教科書だけ！？「ありがとう」への自然な返し方6選"
 description: "「ありがとう！」と言われたとき、教科書通りに「どういたしまして」と答えていませんか？実は日常会話やビジネスでは「いえいえ」「とんでもないです」など別の返事が主流です。本記事では「どういたしまして」が距離を感じさせる理由と場面別の自然な返し方6選をクイズ5問付きで解説します。"
 slug: "kotoba-no-aya-douitashimashite-vs-natural-replies-to-arigatou"
-date: "2027-01-05T08:00:00+09:00"
+date: "2027-01-06T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-kotoba-douitashimashite.webp"
 categories:
   - "ことばのあや"

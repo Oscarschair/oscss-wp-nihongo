@@ -2,7 +2,7 @@
 title: "街角サバイバル：日本の「映画館」鑑賞攻略ガイド｜全席指定・字幕と吹替・エンドロールのマナー"
 description: "日本の映画館（シネコン）で映画を観るときのチケット購入方法（字幕・吹替の違い）や、売店の注文フレーズ、予告編約15分やエンドロールが終わって明かりがつくまで静かに座る鑑賞マナー、スマートな神フレーズやクイズ5問までわかりやすく解説します。"
 slug: "street-japanese-movie-theater-tickets-subtitles-etiquette-guide"
-date: "2027-01-13T08:00:00+09:00"
+date: "2027-01-14T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-street-movie-theater-rpg.webp"
 categories:
   - "街角サバイバル"

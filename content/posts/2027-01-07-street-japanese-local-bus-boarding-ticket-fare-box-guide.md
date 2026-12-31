@@ -2,7 +2,7 @@
 title: "街角サバイバル：日本の「路線バス」乗り方攻略ガイド｜後ろ乗り・整理券・両替機の罠"
 description: "日本の路線バスに乗るとき、「後ろから乗るの？」「整理券ってなに？」「運賃箱からお釣りが出ない！？」と戸惑っていませんか？本記事では後ろ乗り・前乗りの見分け方から、整理券と電光運賃表の読み方、1,000円札の両替手順、困ったときに使える神フレーズまでクイズ5問付きで解説します。"
 slug: "street-japanese-local-bus-boarding-ticket-fare-box-guide"
-date: "2027-01-06T08:00:00+09:00"
+date: "2027-01-07T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-street-local-bus-rpg.webp"
 categories:
   - "街角サバイバル"

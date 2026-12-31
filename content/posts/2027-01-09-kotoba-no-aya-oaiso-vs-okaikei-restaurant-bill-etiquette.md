@@ -2,7 +2,7 @@
 title: "ことばのあや：「おあいそ」は客が使うとNG！？「お会計」とスマートな支払い依頼フレーズ"
 description: "日本の飲食店でお会計を頼むとき、「おあいそお願いします」と言ったことはありませんか？実は「お愛想（おあいそ）」はお店側が使う言葉で、お客から言うと失礼に響く場面があります。その語源と「お会計」「チェック」のスマートな使い分けをクイズ5問付きで解説します。"
 slug: "kotoba-no-aya-oaiso-vs-okaikei-restaurant-bill-etiquette"
-date: "2027-01-08T08:00:00+09:00"
+date: "2027-01-09T08:00:00+09:00"
 thumbnail: "assets/images/thumbnails/thumb-kotoba-oaiso-okaikei.webp"
 categories:
   - "ことばのあや"
